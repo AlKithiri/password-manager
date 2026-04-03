@@ -1,0 +1,8 @@
+vault.json
+.vault_salt
+.env
+__pycache__/
+*.pyc
+dist/
+build/
+*.spec
